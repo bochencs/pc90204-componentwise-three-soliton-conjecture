@@ -1,0 +1,124 @@
+Transverse derivative tests passed for seven cubic rows and the double hyperbola
+Centered, shifted and cubic phase identities passed
+Row one forces incompatible c values -891/32 -704/15
+Row seven forces incompatible c values 42951927/753688 205038838/1746645
+Both cubic pole exclusions passed using all eight signs
+Multiplicity count passed for degrees 6, 8, 10 and 12
+Lean (version 4.35.0, arm64-apple-darwin24.6.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+'PC90204.quadratic_pole' depends on axioms: [propext, Quot.sound]
+'PC90204.cubic_pole' depends on axioms: [propext, Quot.sound]
+'PC90204.odd_leading' depends on axioms: [propext, Quot.sound]
+'PC90204.cubic_sign_product' depends on axioms: [propext, Quot.sound]
+'PC90204.hyperbola_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC90204.first_correction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC90204.shallow_water_factor' depends on axioms: [propext, Quot.sound]
+'PC90204.seventh_second_a' depends on axioms: [propext, Quot.sound]
+'PC90204.seventh_second_b' depends on axioms: [propext, Quot.sound]
+'PC90204.unique_center' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC90204.pole_elimination' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC90204.linear_system' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC90204.type_one' depends on axioms: [propext, Quot.sound]
+'PC90204.type_seven' depends on axioms: [propext, Quot.sound]
+'PC90204.degree_exclusion' depends on axioms: [propext, Quot.sound]
+'PC90204.doubled_hyperbola' depends on axioms: [propext]
+'PC90204.integral_cubic_rows' depends on axioms: [propext]
+'PC90204.quadratic_extension_row' depends on axioms: [propext]
+'PC90204.reduce_quadratic' depends on axioms: [propext, Quot.sound]
+Lean support lemmas passed
+ALL VERIFICATION CHECKS PASSED
+Python 3.12.13 SymPy 1.14.0
+(4) half derivative 10969495627545/256
+M 2799360
+(5) 1 content 6220800 primitive mu
+(5) 3 content 2015539200 primitive -2635*mu - 4608
+(5) 5 content 5877312307200 primitive -10415*mu - 54272
+(5) 7 content 47606229688320000 primitive -5149555*mu - 31745536
+(5) 9 content 1681261607672709120000 primitive -212534153035*mu - 1560667015168
+(5) I content 5852528640 primitive mu
+(5) r content 403107840 primitive 7360*mu*r - 1015*mu - 2112*r + 192
+[II] 6.10 weight 3 ideal generators [(b1 + 1)*(3*b1 + 2)*(9*b1**2 + 9*b1 + 1)/27]
+[II] 6.10 weight 5 ideal generators [(3*b1 + 4)/3]
+[II] 6.10 weight 7 ideal generators [b1 + 2, (9*b2 - 8)/9]
+[II] 6.10 weight 9 ideal generators [(3*b1 + 8)/3, (15*b2 - 32)/15, (135*b3 + 64)/135]
+Parity supports passed, plus two-weight stress through mu=53
+Lemma 1 example e*x**5 + y**2 rank 6 at 0,1,-2
+Lemma 1 example e**7*y**5 + x**2 rank 6 at 0,1,-2
+Lemma 1 example e**5*y**7 + x*y**3 rank 6 at 0,1,-2
+(7) 2*s**2*t**2*(s + t)**2
+(7) -6*s**2*t**2*(s + t)**2*(s**2 + s*t + t**2 - 3)
+(2), (3), (6) leading terms passed
+4.2 full obstruction -d*g + 6*d - 16*g**2 + 54*g + s**4*t**4*(6*d - 18) + s**4*t**2*(-12*d - 15*g + 36) + s**4*(6*d + 15*g - 18) + s**2*t**4*(-12*d - 15*g + 36) + s**2*t**2*(-d*g + 24*d + 84*g - 72) + s**2*(d*g - 12*d + 4*g**2 - 69*g + 36) + t**4*(6*d + 15*g - 18) + t**2*(d*g - 12*d + 4*g**2 - 69*g + 36) - 18
+(8) row 1 linear 274*a - 185*b raw quadratic 136178*a**2 - 26969*a*b - 41728*b**2 - 4608*c - 128304 reduced 32*c + 891
+(8) row 2 linear 1027*a - 701*b raw quadratic 2011576*a**2 - 701413*a*b - 492125*b**2 - 50625*c - 2376000 reduced 15*c + 704
+(8) row 3 linear 4*a + b raw quadratic 13222720*a**2 - 728752*a*b - 1008608*b**2 + 61048728*c - 3479106087 reduced 753688*c - 42951927
+(8) row 4 linear 4*a + b raw quadratic 419564880*a**2 - 3341720*a*b - 27058235*b**2 + 1509101280*c - 177153556032 reduced 1746645*c - 205038838
+5.2 jets mu*s*U(Y) + V(Y) - Derivative(U(Y), Y) -Derivative(U(Y), Y) - Derivative(U(Y), (Y, 2))/s - Derivative(U(Y), Y)/s**2 linear test (78, 42) rank 40
+(3) weight and degree [(-6, 12), (-4, 10), (-2, 4), (-2, 8), (0, 6), (2, 4), (2, 8), (4, 10), (6, 12)]
+degree 4 sorted feasible triples [((1, 2), (1, 2), (1, 2))]
+degree 6 sorted feasible triples []
+degree 8 sorted feasible triples []
+degree 10 sorted feasible triples [((3, 4), (3, 4), (3, 4))]
+degree 12 sorted feasible triples [((3, 6), (3, 6), (3, 6)), ((3, 6), (3, 6), (5, 4)), ((3, 6), (3, 6), (6, 2)), ((3, 6), (3, 6), (6, 4))]
+degree 14 sorted feasible triples []
+degree 16 sorted feasible triples []
+degree 18 sorted feasible triples []
+degree 10 c -7*a first correction 8*a*s**2*t**2*(s + t)**2*(s**2 + s*t + t**2)
+degree 12 c -9*a first correction 12*a*s**2*t**2*(s + t)**2*(s**2 + s*t + t**2)
+Two-projection comparison passed
+Characteristic zero: 27 exact S_N checks at N=3,4,5
+F 1009 1-parabola 6 generic and 1 repeated sample per N passed
+F 1009 1-cubic 6 generic and 1 repeated sample per N passed
+F 1009 1-quintic 6 generic and 1 repeated sample per N passed
+F 1009 2-high 6 generic and 1 repeated sample per N passed
+F 1009 2-exceptional 6 generic and 1 repeated sample per N passed
+F 1009 3-W 6 generic and 1 repeated sample per N passed
+F 1009 4-quartic 6 generic and 1 repeated sample per N passed
+F 1009 5-odd 6 generic and 1 repeated sample per N passed
+F 1009 1-parabola-cylinder 6 generic and 1 repeated sample per N passed
+F 1009 1-cubic-cylinder 6 generic and 1 repeated sample per N passed
+F 1009 1-quintic-cylinder 6 generic and 1 repeated sample per N passed
+F 1009 2-high-cylinder 6 generic and 1 repeated sample per N passed
+F 1009 2-exceptional-cylinder 6 generic and 1 repeated sample per N passed
+F 1009 3-W-cylinder 6 generic and 1 repeated sample per N passed
+F 1009 4-quartic-cylinder 6 generic and 1 repeated sample per N passed
+F 1009 5-odd-cylinder 6 generic and 1 repeated sample per N passed
+F 1009 5-flat-linear 6 generic and 1 repeated sample per N passed
+F 1009 3D-cone 6 generic and 1 repeated sample per N passed
+F 1009 3D-KP 6 generic and 1 repeated sample per N passed
+F 1009 3D-E6 6 generic and 1 repeated sample per N passed
+F 1009 3D-E2 6 generic and 1 repeated sample per N passed
+Repeated factor control S3,S4 mod 1009 0 444
+Negative control extra parabola [(699, 245), (900, 782), (261, 518)] S3 173
+Negative control even mu [(334, 361), (798, 868), (662, 767)] S3 741
+Negative control W flat [(262, 573, 644), (23, 375, 714), (228, 928, 126)] S3 217
+Negative control W other [(999, 202), (994, 471), (906, 49)] S3 299
+Negative control rank 3 off origin [(517, 610, 649), (338, 360, 274), (527, 383, 606)] S3 125
+F 10007 1-parabola 6 generic and 1 repeated sample per N passed
+F 10007 1-cubic 6 generic and 1 repeated sample per N passed
+F 10007 1-quintic 6 generic and 1 repeated sample per N passed
+F 10007 2-high 6 generic and 1 repeated sample per N passed
+F 10007 2-exceptional 6 generic and 1 repeated sample per N passed
+F 10007 3-W 6 generic and 1 repeated sample per N passed
+F 10007 4-quartic 6 generic and 1 repeated sample per N passed
+F 10007 5-odd 6 generic and 1 repeated sample per N passed
+F 10007 1-parabola-cylinder 6 generic and 1 repeated sample per N passed
+F 10007 1-cubic-cylinder 6 generic and 1 repeated sample per N passed
+F 10007 1-quintic-cylinder 6 generic and 1 repeated sample per N passed
+F 10007 2-high-cylinder 6 generic and 1 repeated sample per N passed
+F 10007 2-exceptional-cylinder 6 generic and 1 repeated sample per N passed
+F 10007 3-W-cylinder 6 generic and 1 repeated sample per N passed
+F 10007 4-quartic-cylinder 6 generic and 1 repeated sample per N passed
+F 10007 5-odd-cylinder 6 generic and 1 repeated sample per N passed
+F 10007 5-flat-linear 6 generic and 1 repeated sample per N passed
+F 10007 3D-cone 6 generic and 1 repeated sample per N passed
+F 10007 3D-KP 6 generic and 1 repeated sample per N passed
+F 10007 3D-E6 6 generic and 1 repeated sample per N passed
+F 10007 3D-E2 6 generic and 1 repeated sample per N passed
+Repeated factor control S3,S4 mod 10007 0 7396
+Negative control extra parabola [(3808, 721), (1997, 5223), (1044, 9180)] S3 8751
+Negative control even mu [(2498, 6358), (7155, 2961), (474, 1930)] S3 4510
+Negative control W flat [(3390, 2584, 6993), (9955, 8801, 7962), (8399, 4707, 972)] S3 4485
+Negative control W other [(2230, 3931), (580, 2519), (888, 9714)] S3 3849
+Negative control rank 3 off origin [(577, 2613, 9404), (4255, 2639, 8754), (9684, 7996, 3464)] S3 5358
+Accepted finite-field generic sums 756 nonzero terms 14112 collision checks 126
+ALL HIROTA CROSS-CHECKS PASSED
